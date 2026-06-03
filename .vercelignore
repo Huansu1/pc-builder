@@ -1,0 +1,5 @@
+.browser-data
+.browser-profile
+.playwright-profile
+node_modules
+scripts

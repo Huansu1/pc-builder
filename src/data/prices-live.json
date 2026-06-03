@@ -1,0 +1,853 @@
+{
+  "updatedAt": "2026-06-03T07:40:53.434Z",
+  "prices": {
+    "cpu-ultra9": {
+      "partId": "cpu-ultra9",
+      "priceNew": 4099,
+      "priceUsed": 3000,
+      "jdUrl": "https://search.jd.com/Search?keyword=Ultra9-285K&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=Ultra9-285K",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-ultra7": {
+      "partId": "cpu-ultra7",
+      "priceNew": 2899,
+      "priceUsed": 2100,
+      "jdUrl": "https://search.jd.com/Search?keyword=Ultra7-265K&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=Ultra7-265K",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-ultra5": {
+      "partId": "cpu-ultra5",
+      "priceNew": 1899,
+      "priceUsed": 1350,
+      "jdUrl": "https://search.jd.com/Search?keyword=Ultra5-245K&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=Ultra5-245K",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-14900k": {
+      "partId": "cpu-14900k",
+      "priceNew": 2899,
+      "priceUsed": 2000,
+      "jdUrl": "https://search.jd.com/Search?keyword=i9-14900K&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=i9-14900K",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-14700kf": {
+      "partId": "cpu-14700kf",
+      "priceNew": 1999,
+      "priceUsed": 1400,
+      "jdUrl": "https://search.jd.com/Search?keyword=i7-14700KF&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=i7-14700KF",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-14600kf": {
+      "partId": "cpu-14600kf",
+      "priceNew": 1299,
+      "priceUsed": 900,
+      "jdUrl": "https://search.jd.com/Search?keyword=i5-14600KF&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=i5-14600KF",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-14400f": {
+      "partId": "cpu-14400f",
+      "priceNew": 849,
+      "priceUsed": 580,
+      "jdUrl": "https://search.jd.com/Search?keyword=i5-14400F&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=i5-14400F",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-12400f": {
+      "partId": "cpu-12400f",
+      "priceNew": 499,
+      "priceUsed": 330,
+      "jdUrl": "https://search.jd.com/Search?keyword=i5-12400F&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=i5-12400F",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-12100f": {
+      "partId": "cpu-12100f",
+      "priceNew": 329,
+      "priceUsed": 200,
+      "jdUrl": "https://search.jd.com/Search?keyword=i3-12100F&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=i3-12100F",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-9950x3d": {
+      "partId": "cpu-9950x3d",
+      "priceNew": 4599,
+      "priceUsed": 3300,
+      "jdUrl": "https://search.jd.com/Search?keyword=9950X3D&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=9950X3D",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-9800x3d": {
+      "partId": "cpu-9800x3d",
+      "priceNew": 2799,
+      "priceUsed": 2000,
+      "jdUrl": "https://search.jd.com/Search?keyword=9800X3D&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=9800X3D",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-9700x": {
+      "partId": "cpu-9700x",
+      "priceNew": 1899,
+      "priceUsed": 1350,
+      "jdUrl": "https://search.jd.com/Search?keyword=9700X&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=9700X",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-9600x": {
+      "partId": "cpu-9600x",
+      "priceNew": 1299,
+      "priceUsed": 900,
+      "jdUrl": "https://search.jd.com/Search?keyword=R5-9600X&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=9600X",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-7800x3d": {
+      "partId": "cpu-7800x3d",
+      "priceNew": 2099,
+      "priceUsed": 1500,
+      "jdUrl": "https://search.jd.com/Search?keyword=7800X3D&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=7800X3D",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-7500f": {
+      "partId": "cpu-7500f",
+      "priceNew": 699,
+      "priceUsed": 480,
+      "jdUrl": "https://search.jd.com/Search?keyword=7500F&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=7500F",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-5700x": {
+      "partId": "cpu-5700x",
+      "priceNew": 649,
+      "priceUsed": 450,
+      "jdUrl": "https://search.jd.com/Search?keyword=R7-5700X&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=5700X",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cpu-5600": {
+      "partId": "cpu-5600",
+      "priceNew": 439,
+      "priceUsed": 300,
+      "jdUrl": "https://search.jd.com/Search?keyword=R5-5600&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=R5-5600",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-5090": {
+      "partId": "gpu-5090",
+      "priceNew": 16499,
+      "priceUsed": 12500,
+      "jdUrl": "https://search.jd.com/Search?keyword=RTX5090&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX5090",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-5080": {
+      "partId": "gpu-5080",
+      "priceNew": 8499,
+      "priceUsed": 6500,
+      "jdUrl": "https://search.jd.com/Search?keyword=RTX5080&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX5080",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-5070ti": {
+      "partId": "gpu-5070ti",
+      "priceNew": 5899,
+      "priceUsed": 4400,
+      "jdUrl": "https://search.jd.com/Search?keyword=RTX5070Ti&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX5070Ti",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-5070": {
+      "partId": "gpu-5070",
+      "priceNew": 4399,
+      "priceUsed": 3300,
+      "jdUrl": "https://search.jd.com/Search?keyword=RTX5070&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX5070",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-5060ti": {
+      "partId": "gpu-5060ti",
+      "priceNew": 2999,
+      "priceUsed": 2200,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%93%AD%E7%91%84RTX5060Ti&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX5060Ti",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-5060": {
+      "partId": "gpu-5060",
+      "priceNew": 2299,
+      "priceUsed": 1650,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%BD%B1%E9%A9%B0RTX5060&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX5060",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-4090": {
+      "partId": "gpu-4090",
+      "priceNew": 11999,
+      "priceUsed": 8000,
+      "jdUrl": "https://search.jd.com/Search?keyword=RTX4090&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX4090",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-4080s": {
+      "partId": "gpu-4080s",
+      "priceNew": 5799,
+      "priceUsed": 4200,
+      "jdUrl": "https://search.jd.com/Search?keyword=RTX4080Super&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX4080Super",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-4070s": {
+      "partId": "gpu-4070s",
+      "priceNew": 3599,
+      "priceUsed": 2600,
+      "jdUrl": "https://search.jd.com/Search?keyword=RTX4070Super&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX4070Super",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-4060ti": {
+      "partId": "gpu-4060ti",
+      "priceNew": 2299,
+      "priceUsed": 1600,
+      "jdUrl": "https://search.jd.com/Search?keyword=RTX4060Ti&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX4060Ti",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-4060": {
+      "partId": "gpu-4060",
+      "priceNew": 1899,
+      "priceUsed": 1300,
+      "jdUrl": "https://search.jd.com/Search?keyword=RTX4060&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RTX4060",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-9070xt": {
+      "partId": "gpu-9070xt",
+      "priceNew": 3799,
+      "priceUsed": 2800,
+      "jdUrl": "https://search.jd.com/Search?keyword=RX9070XT&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=9070XT",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-9070": {
+      "partId": "gpu-9070",
+      "priceNew": 3199,
+      "priceUsed": 2300,
+      "jdUrl": "https://search.jd.com/Search?keyword=RX9070&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=9070",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-7900xtx": {
+      "partId": "gpu-7900xtx",
+      "priceNew": 4999,
+      "priceUsed": 3600,
+      "jdUrl": "https://search.jd.com/Search?keyword=RX7900XTX&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=7900XTX",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-7800xt": {
+      "partId": "gpu-7800xt",
+      "priceNew": 2699,
+      "priceUsed": 1900,
+      "jdUrl": "https://search.jd.com/Search?keyword=RX7800XT&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=7800XT",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-6750xt": {
+      "partId": "gpu-6750xt",
+      "priceNew": 1499,
+      "priceUsed": 1000,
+      "jdUrl": "https://search.jd.com/Search?keyword=RX6750XT&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=6750XT",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-6600": {
+      "partId": "gpu-6600",
+      "priceNew": 899,
+      "priceUsed": 580,
+      "jdUrl": "https://search.jd.com/Search?keyword=RX6600&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RX6600",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "gpu-b580": {
+      "partId": "gpu-b580",
+      "priceNew": 1599,
+      "priceUsed": 1100,
+      "jdUrl": "https://search.jd.com/Search?keyword=Intel-Arc-B580&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=Arc-B580",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-z890": {
+      "partId": "mb-z890",
+      "priceNew": 2899,
+      "priceUsed": 2000,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%8D%8E%E7%A1%95Z890-A&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=Z890-A",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-b860m-msi": {
+      "partId": "mb-b860m-msi",
+      "priceNew": 1199,
+      "priceUsed": 800,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%BE%AE%E6%98%9FB860M%E8%BF%AB%E5%87%BB%E7%82%AE&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=B860M%E8%BF%AB%E5%87%BB%E7%82%AE",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-b860m-giga": {
+      "partId": "mb-b860m-giga",
+      "priceNew": 1099,
+      "priceUsed": 730,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%8A%80%E5%98%89B860M%E5%B0%8F%E9%9B%95&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=B860M%E5%B0%8F%E9%9B%95",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-z790": {
+      "partId": "mb-z790",
+      "priceNew": 2099,
+      "priceUsed": 1400,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%8D%8E%E7%A1%95Z790-A&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=Z790-A%E5%90%B9%E9%9B%AA",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-b760m-msi": {
+      "partId": "mb-b760m-msi",
+      "priceNew": 899,
+      "priceUsed": 600,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%BE%AE%E6%98%9FB760M%E8%BF%AB%E5%87%BB%E7%82%AE&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=B760M%E8%BF%AB%E5%87%BB%E7%82%AE",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-b760m-giga": {
+      "partId": "mb-b760m-giga",
+      "priceNew": 849,
+      "priceUsed": 560,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%8A%80%E5%98%89B760M%E5%B0%8F%E9%9B%95&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=B760M%E5%B0%8F%E9%9B%95",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-b760m-maxsun": {
+      "partId": "mb-b760m-maxsun",
+      "priceNew": 579,
+      "priceUsed": 380,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%93%AD%E7%91%84B760M%E7%BB%88%E7%BB%93%E8%80%85&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E9%93%AD%E7%91%84B760M",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-h610m": {
+      "partId": "mb-h610m",
+      "priceNew": 439,
+      "priceUsed": 280,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%8D%8E%E7%A1%95H610M-A&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=H610M-A",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-x870e": {
+      "partId": "mb-x870e",
+      "priceNew": 3999,
+      "priceUsed": 2800,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%8D%8E%E7%A1%95X870E&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=X870E-HERO",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-b850-tomahawk": {
+      "partId": "mb-b850-tomahawk",
+      "priceNew": 1599,
+      "priceUsed": 1100,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%BE%AE%E6%98%9FB850%E6%88%98%E6%96%A7&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=B850%E6%88%98%E6%96%A7",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-b850m-giga": {
+      "partId": "mb-b850m-giga",
+      "priceNew": 1099,
+      "priceUsed": 750,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%8A%80%E5%98%89B850M&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=B850M",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-b650m-tuf": {
+      "partId": "mb-b650m-tuf",
+      "priceNew": 999,
+      "priceUsed": 680,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%8D%8E%E7%A1%95B650M%E9%87%8D%E7%82%AE%E6%89%8B&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=B650M%E9%87%8D%E7%82%AE%E6%89%8B",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-b650m-msi": {
+      "partId": "mb-b650m-msi",
+      "priceNew": 749,
+      "priceUsed": 500,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%BE%AE%E6%98%9FB650M-GAMING&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=B650M",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "mb-b550m": {
+      "partId": "mb-b550m",
+      "priceNew": 599,
+      "priceUsed": 380,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%BE%AE%E6%98%9FB550M%E8%BF%AB%E5%87%BB%E7%82%AE&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=B550M%E8%BF%AB%E5%87%BB%E7%82%AE",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "ram-d5-64g": {
+      "partId": "ram-d5-64g",
+      "priceNew": 1499,
+      "priceUsed": 1050,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%87%91%E5%A3%AB%E9%A1%BFDDR5-64G-5600&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=DDR5-64G",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "ram-d5-32g-kingston": {
+      "partId": "ram-d5-32g-kingston",
+      "priceNew": 899,
+      "priceUsed": 630,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%87%91%E5%A3%AB%E9%A1%BFDDR5-32G-6000&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=DDR5-32G-6000",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "ram-d5-32g-gloway": {
+      "partId": "ram-d5-32g-gloway",
+      "priceNew": 799,
+      "priceUsed": 560,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%85%89%E5%A8%81%E9%BE%99%E6%AD%A6DDR5-6000-A-die&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E5%85%89%E5%A8%81DDR5-6000-A",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "ram-d5-32g-gloway-cx": {
+      "partId": "ram-d5-32g-gloway-cx",
+      "priceNew": 609,
+      "priceUsed": 430,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%85%89%E5%A8%81%E9%BE%99%E6%AD%A6%E5%BC%88DDR5-6000&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E5%85%89%E5%A8%81DDR5-6000",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "ram-d5-16g": {
+      "partId": "ram-d5-16g",
+      "priceNew": 319,
+      "priceUsed": 220,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%87%91%E5%A3%AB%E9%A1%BFDDR5-16G-5600&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=DDR5-16G",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "ram-d5-32g-acer": {
+      "partId": "ram-d5-32g-acer",
+      "priceNew": 999,
+      "priceUsed": 700,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%AE%8F%E7%A2%81%E6%8E%A0%E5%A4%BA%E8%80%85DDR5-7200&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=DDR5-7200",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "ram-d5-32g-gskill": {
+      "partId": "ram-d5-32g-gskill",
+      "priceNew": 1099,
+      "priceUsed": 770,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E8%8A%9D%E5%A5%87DDR5-6800&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E8%8A%9D%E5%A5%87DDR5",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "ram-d4-32g": {
+      "partId": "ram-d4-32g",
+      "priceNew": 349,
+      "priceUsed": 230,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%87%91%E5%A3%AB%E9%A1%BFDDR4-32G-3200&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=DDR4-32G",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "ram-d4-16g": {
+      "partId": "ram-d4-16g",
+      "priceNew": 199,
+      "priceUsed": 120,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%87%91%E5%A3%AB%E9%A1%BFDDR4-16G-3200&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=DDR4-16G",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "stor-9100pro-2t": {
+      "partId": "stor-9100pro-2t",
+      "priceNew": 2999,
+      "priceUsed": 2100,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E4%B8%89%E6%98%9F9100PRO-2TB&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=9100PRO-2T",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "stor-9100pro-1t": {
+      "partId": "stor-9100pro-1t",
+      "priceNew": 1699,
+      "priceUsed": 1190,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E4%B8%89%E6%98%9F9100PRO-1TB&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=9100PRO-1T",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "stor-t705-1t": {
+      "partId": "stor-t705-1t",
+      "priceNew": 1499,
+      "priceUsed": 1050,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E8%8B%B1%E7%9D%BF%E8%BE%BET705-1TB&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=T705-1T",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "stor-990pro-2t": {
+      "partId": "stor-990pro-2t",
+      "priceNew": 2199,
+      "priceUsed": 1500,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E4%B8%89%E6%98%9F990PRO-2TB&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=990PRO-2T",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "stor-990pro-1t": {
+      "partId": "stor-990pro-1t",
+      "priceNew": 1479,
+      "priceUsed": 1000,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E4%B8%89%E6%98%9F990PRO-1TB&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=990PRO-1T",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "stor-sn770-1t": {
+      "partId": "stor-sn770-1t",
+      "priceNew": 899,
+      "priceUsed": 600,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E8%A5%BF%E6%95%B0SN770-1TB&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=SN770-1T",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "stor-tiplus7100-1t": {
+      "partId": "stor-tiplus7100-1t",
+      "priceNew": 899,
+      "priceUsed": 600,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E8%87%B4%E9%92%9BTiPlus7100-1TB&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E8%87%B4%E9%92%9B7100-1T",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "stor-s790-2t": {
+      "partId": "stor-s790-2t",
+      "priceNew": 1499,
+      "priceUsed": 1000,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%A2%B5%E6%83%B3S790-2TB&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E6%A2%B5%E6%83%B3S790-2T",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "stor-870evo-1t": {
+      "partId": "stor-870evo-1t",
+      "priceNew": 599,
+      "priceUsed": 400,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E4%B8%89%E6%98%9F870EVO-1TB&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=870EVO-1T",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-corsair-rm850x": {
+      "partId": "psu-corsair-rm850x",
+      "priceNew": 999,
+      "priceUsed": 700,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%B5%B7%E7%9B%97%E8%88%B9RM850x&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RM850x",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-corsair-rm750x": {
+      "partId": "psu-corsair-rm750x",
+      "priceNew": 899,
+      "priceUsed": 630,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%B5%B7%E7%9B%97%E8%88%B9RM750x&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RM750x",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-seasonic-gx1000": {
+      "partId": "psu-seasonic-gx1000",
+      "priceNew": 959,
+      "priceUsed": 680,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%B5%B7%E9%9F%B5GX1000&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E6%B5%B7%E9%9F%B5GX1000",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-seasonic-gx850": {
+      "partId": "psu-seasonic-gx850",
+      "priceNew": 759,
+      "priceUsed": 530,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%B5%B7%E9%9F%B5GX850&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E6%B5%B7%E9%9F%B5GX850",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-seasonic-gx750": {
+      "partId": "psu-seasonic-gx750",
+      "priceNew": 619,
+      "priceUsed": 430,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%B5%B7%E9%9F%B5GX750&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E6%B5%B7%E9%9F%B5GX750",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-superflower-850": {
+      "partId": "psu-superflower-850",
+      "priceNew": 888,
+      "priceUsed": 620,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%8C%AF%E5%8D%8ELEADEX850&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E6%8C%AF%E5%8D%8E850",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-superflower-750": {
+      "partId": "psu-superflower-750",
+      "priceNew": 699,
+      "priceUsed": 490,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%8C%AF%E5%8D%8ELEADEX750&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E6%8C%AF%E5%8D%8E750",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-antec-ne850": {
+      "partId": "psu-antec-ne850",
+      "priceNew": 759,
+      "priceUsed": 530,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%AE%89%E9%92%9B%E5%85%8BNE850&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E5%AE%89%E9%92%9B%E5%85%8BNE850",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-antec-hcg750": {
+      "partId": "psu-antec-hcg750",
+      "priceNew": 869,
+      "priceUsed": 600,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%AE%89%E9%92%9B%E5%85%8BHCG750&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=HCG750",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-coolermaster-v850": {
+      "partId": "psu-coolermaster-v850",
+      "priceNew": 889,
+      "priceUsed": 620,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%85%B7%E5%86%B7V-SFX-850&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E9%85%B7%E5%86%B7SFX850",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-greatwall-g7": {
+      "partId": "psu-greatwall-g7",
+      "priceNew": 419,
+      "priceUsed": 280,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%95%BF%E5%9F%8EG7-750&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E9%95%BF%E5%9F%8EG7",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-sama-xf750": {
+      "partId": "psu-sama-xf750",
+      "priceNew": 339,
+      "priceUsed": 210,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%85%88%E9%A9%ACXF750&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E5%85%88%E9%A9%AC750",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "psu-evga-850": {
+      "partId": "psu-evga-850",
+      "priceNew": 899,
+      "priceUsed": 630,
+      "jdUrl": "https://search.jd.com/Search?keyword=EVGA-850-G7&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=EVGA850",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-o11vision": {
+      "partId": "case-o11vision",
+      "priceNew": 799,
+      "priceUsed": 550,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E8%81%94%E5%8A%9BO11-Vision&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E5%8C%85%E8%B1%AA%E6%96%AFO11",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-lancool216": {
+      "partId": "case-lancool216",
+      "priceNew": 479,
+      "priceUsed": 330,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E8%81%94%E5%8A%9BLANCOOL-216&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=LANCOOL-216",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-nv5": {
+      "partId": "case-nv5",
+      "priceNew": 629,
+      "priceUsed": 440,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E8%BF%BD%E9%A3%8E%E8%80%85NV5&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E8%BF%BD%E9%A3%8E%E8%80%85NV5",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-4000d": {
+      "partId": "case-4000d",
+      "priceNew": 569,
+      "priceUsed": 390,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%B5%B7%E7%9B%97%E8%88%B94000D&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=4000D-Airflow",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-6500x": {
+      "partId": "case-6500x",
+      "priceNew": 879,
+      "priceUsed": 600,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%B5%B7%E7%9B%97%E8%88%B96500X&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E6%B5%B7%E7%9B%97%E8%88%B96500X",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-north": {
+      "partId": "case-north",
+      "priceNew": 799,
+      "priceUsed": 540,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%88%86%E5%BD%A2%E5%B7%A5%E8%89%BANorth&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E5%88%86%E5%BD%A2North",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-popair": {
+      "partId": "case-popair",
+      "priceNew": 499,
+      "priceUsed": 340,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%88%86%E5%BD%A2%E5%B7%A5%E8%89%BAPop-Air&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=Pop-Air",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-d31": {
+      "partId": "case-d31",
+      "priceNew": 349,
+      "priceUsed": 230,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E4%B9%94%E6%80%9D%E4%BC%AFD31&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E4%B9%94%E6%80%9D%E4%BC%AFD31",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-xinjingjie": {
+      "partId": "case-xinjingjie",
+      "priceNew": 369,
+      "priceUsed": 240,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%85%88%E9%A9%AC%E6%96%B0%E5%A2%83%E7%95%8C&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E5%85%88%E9%A9%AC%E6%96%B0%E5%A2%83%E7%95%8C",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-mx600": {
+      "partId": "case-mx600",
+      "priceNew": 349,
+      "priceUsed": 230,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%AA%A8%E4%BC%BDMX600&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E9%AA%A8%E4%BC%BDMX600",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-h5flow": {
+      "partId": "case-h5flow",
+      "priceNew": 579,
+      "priceUsed": 390,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%81%A9%E6%9D%B0H5-Flow&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E6%81%A9%E6%9D%B0H5",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-p20c": {
+      "partId": "case-p20c",
+      "priceNew": 319,
+      "priceUsed": 200,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%AE%89%E9%92%9B%E5%85%8BP20C&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=P20C",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-z20": {
+      "partId": "case-z20",
+      "priceNew": 279,
+      "priceUsed": 180,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E4%B9%94%E6%80%9D%E4%BC%AFZ20&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=%E4%B9%94%E6%80%9D%E4%BC%AFZ20",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "case-fara": {
+      "partId": "case-fara",
+      "priceNew": 199,
+      "priceUsed": 120,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%93%B6%E6%AC%A3FARA-R1&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=FARA-R1",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-pa120": {
+      "partId": "cool-pa120",
+      "priceNew": 119,
+      "priceUsed": 65,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%88%A9%E6%B0%91PA120SE&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=PA120",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-ax120": {
+      "partId": "cool-ax120",
+      "priceNew": 59,
+      "priceUsed": 35,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E5%88%A9%E6%B0%91AX120R-SE&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=AX120",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-nhd15g2": {
+      "partId": "cool-nhd15g2",
+      "priceNew": 649,
+      "priceUsed": 430,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E7%8C%AB%E5%A4%B4%E9%B9%B0NH-D15-G2&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=NH-D15-G2",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-dp-ak620": {
+      "partId": "cool-dp-ak620",
+      "priceNew": 199,
+      "priceUsed": 130,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E4%B9%9D%E5%B7%9E%E9%A3%8E%E7%A5%9EAK620&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=AK620",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-dp-ag400": {
+      "partId": "cool-dp-ag400",
+      "priceNew": 79,
+      "priceUsed": 45,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E4%B9%9D%E5%B7%9E%E9%A3%8E%E7%A5%9EAG400&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=AG400",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-pccooler-rz620": {
+      "partId": "cool-pccooler-rz620",
+      "priceNew": 169,
+      "priceUsed": 110,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E8%B6%85%E9%A2%91%E4%B8%89RZ620&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=RZ620",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-idcooling-255": {
+      "partId": "cool-idcooling-255",
+      "priceNew": 149,
+      "priceUsed": 95,
+      "jdUrl": "https://search.jd.com/Search?keyword=ID-COOLING-SE255&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=SE255",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-dp-ls720": {
+      "partId": "cool-dp-ls720",
+      "priceNew": 459,
+      "priceUsed": 300,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E4%B9%9D%E5%B7%9E%E9%A3%8E%E7%A5%9ELS720SE&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=LS720",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-vk-a360": {
+      "partId": "cool-vk-a360",
+      "priceNew": 399,
+      "priceUsed": 260,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E7%93%A6%E5%B0%94%E5%9F%BA%E9%87%8CA360&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=A360",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-vk-a240": {
+      "partId": "cool-vk-a240",
+      "priceNew": 279,
+      "priceUsed": 180,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E7%93%A6%E5%B0%94%E5%9F%BA%E9%87%8CA240&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=A240",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-cm-t620s": {
+      "partId": "cool-cm-t620s",
+      "priceNew": 149,
+      "priceUsed": 90,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E9%85%B7%E5%86%B7T620S&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=T620S",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    },
+    "cool-corsair-h150": {
+      "partId": "cool-corsair-h150",
+      "priceNew": 899,
+      "priceUsed": 600,
+      "jdUrl": "https://search.jd.com/Search?keyword=%E6%B5%B7%E7%9B%97%E8%88%B9H150i&enc=utf-8",
+      "xianyuUrl": "https://s.2.taobao.com/list/list.htm?q=H150i",
+      "fetchedAt": "2026-06-03T07:40:53.434Z"
+    }
+  }
+}
