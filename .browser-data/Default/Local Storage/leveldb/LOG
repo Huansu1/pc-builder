@@ -1,0 +1,14 @@
+2026/06/03-15:09:19.612 8f0 Creating DB C:\Users\Huansu\pc-builder\.browser-data\Default\Local Storage\leveldb since it was missing.
+2026/06/03-15:09:19.620 8f0 Reusing MANIFEST C:\Users\Huansu\pc-builder\.browser-data\Default\Local Storage\leveldb/MANIFEST-000001
+2026/06/03-15:09:32.439 2eb8 Level-0 table #5: started
+2026/06/03-15:09:32.445 2eb8 Level-0 table #5: 298387 bytes OK
+2026/06/03-15:09:32.446 2eb8 Delete type=0 #3
+2026/06/03-15:09:32.615 2eb8 Level-0 table #7: started
+2026/06/03-15:09:32.619 2eb8 Level-0 table #7: 103271 bytes OK
+2026/06/03-15:09:32.620 2eb8 Delete type=0 #4
+2026/06/03-15:09:33.821 2eb8 Level-0 table #9: started
+2026/06/03-15:09:33.826 2eb8 Level-0 table #9: 101567 bytes OK
+2026/06/03-15:09:33.827 2eb8 Delete type=0 #6
+2026/06/03-15:13:27.398 2eb8 Level-0 table #11: started
+2026/06/03-15:13:27.400 2eb8 Level-0 table #11: 35124 bytes OK
+2026/06/03-15:13:27.401 2eb8 Delete type=0 #8
